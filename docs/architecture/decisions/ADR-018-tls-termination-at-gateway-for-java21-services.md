@@ -1,9 +1,9 @@
 ---
 status: accepted
 date: 2026-12-06
-decision-makers: Engineering Lead (decisions delegated by Ali Çopur on 2026-12-04)
+decision-makers: Engineering Lead (decisions delegated by the owner on 2026-12-04)
 consulted: data-architect, application-architect, technology-architect (synthesis: orders/answers/pqc-gate-synthesis.md, accepted 2026-12-06)
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-018: Terminate hybrid-PQC TLS at an OpenSSL 3.5 gateway for Java 21 services

@@ -1,16 +1,16 @@
 ---
 status: accepted
 date: 2026-12-06
-decision-makers: Engineering Lead (decisions delegated by Ali Çopur on 2026-12-04)
+decision-makers: Engineering Lead (decisions delegated by the owner on 2026-12-04)
 consulted: data-architect, application-architect, technology-architect (synthesis: orders/answers/pqc-gate-synthesis.md, accepted 2026-12-06)
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-015: Stack- and environment-agnostic PQC gate with a pinned-OpenSSL container probe
 
 ## Context and Problem Statement
 
-Ali asked for post-quantum (hybrid ML-KEM) TLS checks as a security-gate improvement and for one solution that works for every project driving in Kaneo (Java/Spring, Node, Go, Python, serverless; local compose, self-hosted and GitHub-hosted runners, k8s, cloud). Public testers exist (Cloudflare Radar, Wiz, pqc.naiv.no, qsenselab) but a gate must not depend on third-party websites. The Mac's default OpenSSL is 4.1 and Alpine 3.22 ships 3.5.x, so the engine version must be pinned.
+Owner asked for post-quantum (hybrid ML-KEM) TLS checks as a security-gate improvement and for one solution that works for every project driving in Kaneo (Java/Spring, Node, Go, Python, serverless; local compose, self-hosted and GitHub-hosted runners, k8s, cloud). Public testers exist (Cloudflare Radar, Wiz, pqc.naiv.no, qsenselab) but a gate must not depend on third-party websites. The Mac's default OpenSSL is 4.1 and Alpine 3.22 ships 3.5.x, so the engine version must be pinned.
 
 ## Decision Drivers
 
