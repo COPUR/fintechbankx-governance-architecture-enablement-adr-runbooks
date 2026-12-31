@@ -1,16 +1,16 @@
 ---
 status: "accepted"
 date: 2026-12-06
-decision-makers: Ali Çopur (2026-12-06 10:14 Dubai); Engineering Lead
+decision-makers: the owner (2026-12-06 10:14); Engineering Lead
 consulted: -
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-022: Cumulative regression gate: every MVP-n covers all earlier MVPs
 
 ## Context and Problem Statement
 
-Iterative MVPs could pass their own new journey while breaking an earlier one. Ali ruled that each MVP must satisfy and cover the previous MVPs' feature sets and regression tests.
+Iterative MVPs could pass their own new journey while breaking an earlier one. Owner ruled that each MVP must satisfy and cover the previous MVPs' feature sets and regression tests.
 
 ## Decision Drivers
 

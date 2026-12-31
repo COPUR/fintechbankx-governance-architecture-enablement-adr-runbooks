@@ -1,9 +1,9 @@
 ---
 status: "accepted"
 date: 2026-12-06
-decision-makers: Ali Çopur (request t201u, 2026-12-06); Engineering Lead
+decision-makers: the owner (request t201u, 2026-12-06); Engineering Lead
 consulted: -
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-025: Disk maintenance with an allowlist, inside the existing nightly job, no new launchd jobs
@@ -15,7 +15,7 @@ The Mac volume was at 98% and the Docker VM at 99% because CI images, test volum
 ## Decision Drivers
 
 * Never touch live data
-* No new scheduled job without Ali's yes
+* No new scheduled job without the owner's yes
 * Self-healing when space is low
 
 ## Considered Options

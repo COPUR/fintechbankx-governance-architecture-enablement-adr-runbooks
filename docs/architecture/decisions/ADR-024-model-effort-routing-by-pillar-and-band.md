@@ -1,9 +1,9 @@
 ---
 status: "accepted"
 date: 2026-12-06
-decision-makers: Ali Çopur (request t193u, 2026-12-06); Engineering Lead
+decision-makers: the owner (request t193u, 2026-12-06); Engineering Lead
 consulted: -
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-024: Model and effort routing by pillar and complexity band, Hydrogen Medium as default
@@ -25,7 +25,7 @@ Overnight, sub-agents ran 99% on Hydrogen High because each spawn copied its chi
 
 ## Decision Outcome
 
-Chosen: second option. Hydrogen Medium is the cheap default; Flash only for mechanical jobs; Hydrogen High for chiefs and S3-S4 build; Neon-High (intensive mode) for security-critical or saga-critical review, one turn; Carbon after a second escalation; Argon/Pro only when deadlocked. Step budgets S1 90, S2 140, S3 330, S4 1,100. `pillar_infer.py` scores every prompt and blends Ali's last three messages at 25%.
+Chosen: second option. Hydrogen Medium is the cheap default; Flash only for mechanical jobs; Hydrogen High for chiefs and S3-S4 build; Neon-High (intensive mode) for security-critical or saga-critical review, one turn; Carbon after a second escalation; Argon/Pro only when deadlocked. Step budgets S1 90, S2 140, S3 330, S4 1,100. `pillar_infer.py` scores every prompt and blends the owner's last three messages at 25%.
 
 ### Consequences
 

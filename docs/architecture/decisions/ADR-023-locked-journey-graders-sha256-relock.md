@@ -1,9 +1,9 @@
 ---
 status: "accepted"
 date: 2026-12-06
-decision-makers: Engineering Lead (delegated decisions); precedent set 2026-12-06 10:55 Dubai
+decision-makers: Engineering Lead (delegated decisions); precedent set 2026-12-06 10:55
 consulted: technology-architect and cicd-devsecops approve a re-lock
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-023: Locked journey graders with a sha256 manifest and a one-time controlled re-lock

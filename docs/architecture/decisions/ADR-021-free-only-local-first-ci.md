@@ -1,16 +1,16 @@
 ---
 status: "accepted"
 date: 2026-12-06
-decision-makers: Ali Çopur; Engineering Lead
+decision-makers: the owner; Engineering Lead
 consulted: -
-informed: Ali Çopur
+informed: the owner
 ---
 
 # ADR-021: Free-only, local-first CI: self-hosted copur-free runners for private repos, GitHub-hosted for public repos
 
 ## Context and Problem Statement
 
-On 2026-12-05 GitHub Actions stopped starting on private repos after a billing block. Ali required free-only GitHub use and local-first work (2026-12-05 23:27 Dubai).
+On 2026-12-05 GitHub Actions stopped starting on private repos after a billing block. Owner required free-only GitHub use and local-first work (2026-12-05 23:27).
 
 ## Decision Drivers
 
